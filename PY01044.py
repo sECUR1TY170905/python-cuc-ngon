@@ -1,0 +1,8 @@
+s1=input().lower().split()
+s2=input().lower().split()
+se1=set(s1)
+se2=set(s2)
+giao=sorted(se1&se2)
+hop=sorted(se1|se2)
+print(" ".join(hop))
+print(" ".join(giao))
